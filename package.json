@@ -1,0 +1,24 @@
+{
+  "devDependencies": {
+    "typescript": "7.0.2"
+  },
+  "name": "hw4",
+  "version": "1.0.0",
+  "description": "node --version v24.22.3",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sergeponomarev/vibe-coding-hw4.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sergeponomarev/vibe-coding-hw4/issues"
+  },
+  "homepage": "https://github.com/sergeponomarev/vibe-coding-hw4#readme"
+}
